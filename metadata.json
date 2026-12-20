@@ -1,0 +1,6 @@
+{
+  "name": "QuickRide — Simple Car Rental Booking App",
+  "description": "Browse rental cars, filter by category, transmission, and price, calculate trip totals, and manage reservations saved locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
